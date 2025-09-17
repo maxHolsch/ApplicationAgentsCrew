@@ -1,0 +1,10 @@
+crewai==0.70.1
+chromadb==0.5.15
+openai==1.51.2
+pypdf2==3.0.1
+pdfplumber==0.11.4
+python-dotenv==1.0.1
+pydantic==2.9.2
+tiktoken==0.8.0
+numpy==1.26.4
+pandas==2.2.3
