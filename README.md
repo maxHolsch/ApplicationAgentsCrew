@@ -5,7 +5,7 @@ Hi Y'all! Please start here for my application answerer!
 The idea is that is's built to be a club/job application writing assistant powered by CrewAI that uses RAG (Retrieval-Augmented Generation) to search through your past applications and creates multiple versions using specialized AI agents, then evaluates them using simulated YC partner agents to select the best version. I haven't included my specific applications in what I'm sharing here, but feel free to put your own into this! Hope you enjoy:)
 
 
-Built with documentation + code assistance of Claude. I tried to build this with getting the best understanding I could of crew.ai, and how organizing crews works. Please go into the application logs to see the best version.
+Built with documentation + code assistance of Claude. I tried to build this with getting the best understanding I could of crew.ai, and how organizing crews works. If there are any issues with this whatsoever I am more than happy to write this assignment by hand, just figured I could get more experience with orchestrating multiple agents this way. Please go into the application logs to see the best version.
 
 ## Features
 
